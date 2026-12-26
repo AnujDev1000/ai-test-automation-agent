@@ -1,9 +1,16 @@
 # TestPilot – AI-Powered Test Automation Agent
 
-\<p align="center">   \<strong>Transform natural-language requirements into automated browser tests using Generative AI.\</strong> \</p>
+<p align="center">
+  <strong>Transform natural-language requirements into automated browser tests using Generative AI.</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.11+-blue?logo=python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)" />   \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?logo=react](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)" />   \<img src="[https://img.shields.io/badge/Playwright-Automation-2EAD33?logo=playwright](https://img.shields.io/badge/Playwright-Automation-2EAD33?logo=playwright)" />   \<img src="[https://img.shields.io/badge/Google%20Gemini-Generative%20AI-4285F4?logo=google](https://img.shields.io/badge/Google%20Gemini-Generative%20AI-4285F4?logo=google)" /> \</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-blue?logo=python" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react" alt="React" />
+  <img src="https://img.shields.io/badge/Playwright-Automation-2EAD33?logo=playwright" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-Generative%20AI-4285F4?logo=google" alt="Google Gemini" />
+</p>
 ## Overview
 
 **TestPilot** is an AI-powered web test automation platform that converts natural-language testing requirements into structured test cases, executes them using Playwright, and analyzes failures using Google Gemini.
@@ -57,23 +64,27 @@ Users provide an application URL and testing requirements through a React dashbo
 
 ## Application Screenshots
 
-### Dashboard
+### 1. TestPilot Dashboard
 
 The dashboard allows users to enter an application URL and describe testing requirements.
 
+![TestPilot Dashboard](./screenshots/dashboard.png)
 
+---
 
-### Test Execution Details
+### 2. Test Execution Details
 
 Displays generated test cases, individual execution steps, and pass/fail status.
 
+![Test Execution Details](./screenshots/test-details.png)
 
+---
 
-### AI Failure Analysis
+### 3. AI Failure Analysis
 
 Displays the failed step, AI-identified root cause, and suggested resolution.
 
-
+![AI Failure Analysis](./screenshots/failure-analysis.png)
 
 ## System Architecture
 
